@@ -1,0 +1,39 @@
+# Event Horizon: warm full dark. Pure black void, subtle warm obsidian steps,
+# parchment-silver foregrounds, and restrained photon-ring amber accent.
+
+mode = "dark"
+
+accent = "#d99b52"
+selection = "#2e2721"
+muted = "#8f857b"
+
+splash_background = "#000000"
+splash_foreground = "#ebe5dc"
+splash_accent = "#d99b52"
+splash_error = "#d4847a"
+
+background = "#000000"
+dark_background = "#090807"
+darker_background = "#000000"
+lighter_background = "#13110f"
+
+foreground = "#e8e2d9"
+dark_foreground = "#706860"
+light_foreground = "#c4bcb1"
+bright_foreground = "#fffaf2"
+
+red = "#d4847a"
+yellow = "#dec082"
+orange = "#d99b52"
+green = "#9cb893"
+cyan = "#8eb5b0"
+blue = "#91a6bd"
+magenta = "#b89cb8"
+brown = "#a68568"
+
+bright_red = "#e09b92"
+bright_yellow = "#ebd3a0"
+bright_green = "#b3caa9"
+bright_cyan = "#a7c8c4"
+bright_blue = "#a9bbd0"
+bright_magenta = "#cbb2cb"
