@@ -10,7 +10,7 @@ A warm dark-black static theme for Omarchy 4.6+, built around real astronomical 
 omarchy theme install https://github.com/advocu/omarchy-event-horizon-theme
 ```
 
-Once the theme is listed in the Omarchy theme marketplace, you can also install it by name with `omarchy theme install event-horizon`. The theme installs as `event-horizon` (the repo name without the `omarchy-` prefix and `-theme` suffix). Switch to it later with `omarchy theme set event-horizon` or Super + Ctrl + T. Cycle the five backgrounds with `omarchy theme bg next` or Super + Ctrl + W.
+Once the theme is listed in the Omarchy theme marketplace, you can also install it by name with `omarchy theme install event-horizon-advocu` (the registry lists it as `event-horizon-advocu` because another theme already uses the name `event-horizon`). Installing from the GitHub URL above puts the theme in `event-horizon` (the repo name without the `omarchy-` prefix and `-theme` suffix); installing by marketplace name puts it in `event-horizon-advocu`. Switch to it later with `omarchy theme set event-horizon` or `omarchy theme set event-horizon-advocu`, whichever matches the folder it installed into, or Super + Ctrl + T. Cycle the five backgrounds with `omarchy theme bg next` or Super + Ctrl + W.
 
 Event Horizon is a **static-only** theme: it ships `colors.toml` and five 4K static wallpapers in `backgrounds/`. Omarchy generates the shell, terminals, editors, btop, Chromium, Qt, and keyboard colours automatically from `colors.toml`.
 
